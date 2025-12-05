@@ -16,13 +16,13 @@ form.addEventListener("submit", (event) => {
     li.textContent = text;
     li.classList.add("item");
 
-    // Seleccionar el item al hacer clic
+    // SELECCIONAR TAREA
     li.addEventListener("click", () => {
-        // Quitar selección previa
+    
         const selected = document.querySelector(".selected");
         if (selected) selected.classList.remove("selected");
 
-        // Marcar el clicado
+        // PARA SELECCIONAR OTRA TAREA
         li.classList.add("selected");
     });
 
@@ -33,7 +33,7 @@ form.addEventListener("submit", (event) => {
     empty.style.display = "none";
 });
 
-// EDITAR
+// PARA EDITAR TAREA
 editBtn.addEventListener("click", () => {
     const selected = document.querySelector(".selected");
     if (!selected) return alert("Selecciona un elemento");
@@ -44,7 +44,7 @@ editBtn.addEventListener("click", () => {
     }
 });
 
-// BORRAR
+// PARA BORRAR TAREA
 deleteBtn.addEventListener("click", () => {
     const selected = document.querySelector(".selected");
     if (!selected) return alert("Selecciona un elemento");
